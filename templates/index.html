@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bluetooth Headphone Price Predictor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>🎧 Headphone Price Predictor</h1>
+
+            <p>
+                Predict the suitable market price of Bluetooth headphones
+                using Machine Learning.
+            </p>
+
+        </div>
+
+
+        <div class="form-container">
+
+            <h2>Enter Headphone Specifications</h2>
+
+
+            <form method="POST">
+
+                <div class="form-group">
+
+                    <label>Brand</label>
+
+                    <select name="brand" required>
+
+                        <option value="">Select Brand</option>
+
+                        {% for item in options.brand %}
+
+                        <option value="{{ item }}">{{ item }}</option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Form Factor</label>
+
+                    <select name="form_factor" required>
+
+                        <option value="">Select Form Factor</option>
+
+                        {% for item in options.form_factor %}
+
+                        <option value="{{ item }}">{{ item }}</option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Connectivity</label>
+
+                    <select name="connectivity" required>
+
+                        <option value="">Select Connectivity</option>
+
+                        {% for item in options.connectivity %}
+
+                        <option value="{{ item }}">{{ item }}</option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Water Resistance Rating</label>
+
+                    <select name="ip_rating">
+
+                        <option value="">Not specified</option>
+
+                        {% for item in options.ip_rating %}
+
+                        <option value="{{ item }}">{{ item }}</option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Driver Size (mm)</label>
+
+                    <input
+                        type="number"
+                        name="driver_size_mm"
+                        step="any"
+                        min="0"
+                        placeholder="Example: 13"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Bluetooth Version</label>
+
+                    <input
+                        type="number"
+                        name="bluetooth_version"
+                        step="0.1"
+                        min="0"
+                        placeholder="Example: 5.3"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Low Latency (ms)</label>
+
+                    <input
+                        type="number"
+                        name="low_latency_ms"
+                        step="any"
+                        min="0"
+                        placeholder="Example: 45"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Active Noise Cancellation (ANC)</label>
+
+                    <select name="has_anc">
+
+                        <option value="0">No</option>
+
+                        <option value="1">Yes</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Environmental Noise Cancellation (ENC)</label>
+
+                    <select name="has_enc">
+
+                        <option value="0">No</option>
+
+                        <option value="1">Yes</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Sound Isolation</label>
+
+                    <select name="has_sound_isolation">
+
+                        <option value="0">No</option>
+
+                        <option value="1">Yes</option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="submit">
+
+                    Predict Headphone Price
+
+                </button>
+
+
+            </form>
+
+
+            {% if prediction %}
+
+            <div class="result">
+
+                <h2>Estimated Headphone Price</h2>
+
+                <h1>{{ prediction }}</h1>
+
+                <p>Machine Learning Prediction</p>
+
+            </div>
+
+            {% endif %}
+
+
+            {% if error %}
+
+            <div class="error">
+
+                {{ error }}
+
+            </div>
+
+            {% endif %}
+
+
+        </div>
+        <div class="metrics-card">
+
+    <h2>Model Performance</h2>
+
+    <p class="metrics-subtitle">
+        Evaluated on unseen test data
+    </p>
+
+    <div class="metrics-grid">
+
+        <div class="metric-box">
+            <h3>MAE</h3>
+            <p>₹{{ metrics.mae }}</p>
+        </div>
+
+        <div class="metric-box">
+            <h3>RMSE</h3>
+            <p>₹{{ metrics.rmse }}</p>
+        </div>
+
+        <div class="metric-box">
+            <h3>R² Score</h3>
+            <p>{{ (metrics.r2 * 100)|round(2) }}%</p>
+        </div>
+
+    </div>
+
+</div>
+
+        <footer>
+
+            Bluetooth Headphone Price Prediction | Machine Learning Project
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

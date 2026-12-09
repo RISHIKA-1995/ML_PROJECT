@@ -1,0 +1,301 @@
+brand_normalized,Form Factor,Connectivity,ip_rating,driver_size_mm,bluetooth_version,low_latency_ms,has_anc,has_enc,has_sound_isolation,price_inr
+realme,In Ear,Wireless,IP55,13.6,5.4,45,1,0,0,1599
+realme,In Ear,Wireless,IP55,12.4,5.4,45,1,0,0,999
+realme,In Ear,Wireless,IP55,13.6,5.4,45,1,0,0,1599
+realme,In Ear,Wireless,IP55,12.4,5.4,45,1,0,0,1199
+realme,In Ear,Wireless,IP55,13.6,5.4,45,1,0,0,1599
+realme,In Ear,Wireless,IP55,12.4,5.4,45,1,0,0,1099
+boAt,In Ear,Bluetooth,IPX7,40.0,5.4,60,0,1,0,999
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,7991
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,8990
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,8990
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,8390
+pTron,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,698
+pTron,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,699
+ZEBRONICS,In Ear,Bluetooth 5.0,IPX4,13.0,5.0,45,0,1,0,449
+JBL,On Ear,Bluetooth 5.0,IPX0,40.0,5.0,45,0,1,0,2799
+JBL,On Ear,Bluetooth 5.0,IPX0,40.0,5.0,45,0,1,0,2799
+JBL,On Ear,Wireless,IPX0,40.0,5.3,45,0,1,0,2999
+JBL,On Ear,Wireless,IPX0,40.0,5.0,45,0,1,0,2799
+HP,On Ear,Wireless,IPX4,40.0,5.3,45,0,1,0,1306
+JBL,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,5499
+JBL,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,5499
+JBL,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,5499
+boAt,Over Ear,Bluetooth,IPX7,40.0,5.3,40,1,0,0,1999
+boAt,In Ear,Bluetooth 5.2,IPX5,13.0,5.2,45,0,1,0,1999
+boAt,On Ear,Wireless,IPX7,40.0,5.3,45,0,1,0,637
+boAt,On Ear,Bluetooth,IPX4,40.0,5.3,45,0,1,0,2899
+boAt,Over Ear,Bluetooth,IPX4,50.0,5.3,40,0,0,1,2999
+boAt,In Ear,Wireless,IPX4,13.0,5.3,45,1,0,0,1083
+Noise,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,2499
+Noise,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,2499
+Noise,On Ear,Wireless,IPX4,40.0,5.3,45,0,0,0,1699
+Noise,On Ear,Wireless,IPX4,40.0,5.3,45,0,0,0,1699
+Noise,On Ear,Wireless,IPX4,40.0,5.3,45,0,0,0,1699
+Noise,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,2499
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,0,1,0,2999
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,0,1,0,2999
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,0,1,0,2999
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,0,1,0,2999
+boAt,Over Ear,Bluetooth,IPX7,40.0,5.3,40,0,0,1,1099
+boAt,On Ear,Bluetooth,IPX7,40.0,5.3,45,0,1,0,1099
+boAt,On Ear,Bluetooth,IPX7,40.0,5.3,45,0,1,0,1055
+boAt,Neckband,Bluetooth,IPX4,13.0,5.3,45,1,0,0,999
+boAt,In Ear,"Wired, Wireless",IPX7,13.0,5.3,45,0,1,0,1049
+boAt,In Ear,Bluetooth,IPX7,13.0,5.3,45,0,1,0,1099
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,899
+boAt,In Ear,Bluetooth 5.2,IPX4,12.0,5.2,45,0,1,0,899
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,1799
+Portronics,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,1149
+Portronics,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,1149
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,1,0,0,2899
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,1,0,0,2899
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,1,0,0,2899
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,879
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+Generic,Over Ear,Wireless,IPX4,40.0,5.1,40,0,1,0,299
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.4,60,0,1,0,949
+Generic,In Ear,Wireless,IPX4,13.0,5.3,45,1,0,0,351
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,14909
+Sony,Over Ear,Wireless,IPX7,40.0,5.3,40,1,0,0,13990
+Sony,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,14990
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,349
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,398
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,399
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,398
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1099
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1005
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1099
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,1,0,0,1399
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.3,40,0,1,0,1399
+pTron,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,897
+pTron,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,898
+pTron,Over Ear,Wireless,IPX4,40.0,5.4,40,0,1,0,899
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,497
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,497
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,497
+INVICTO,On Ear,Wireless,IPX4,40.0,5.3,45,0,1,0,395
+boAt,Neckband,Bluetooth,IPX5,13.0,5.2,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX5,13.0,5.2,45,0,1,0,999
+boAt,Neckband,Bluetooth,IPX5,13.0,5.2,45,0,1,0,999
+ZEBRONICS,Over Ear,Wireless,IPX7,40.0,6.0,40,0,1,0,878
+ZEBRONICS,On Ear,Wireless,IPX0,40.0,6.0,45,0,1,0,999
+ZEBRONICS,Over Ear,Wireless,IPX7,40.0,6.0,40,0,1,0,999
+ZEBRONICS,Over Ear,Wireless,IPX7,40.0,6.0,40,0,1,0,919
+Sony,Over Ear,"Bluetooth, Wireless",IPX0,40.0,5.3,40,1,0,0,24990
+Sony,Over Ear,"Bluetooth, Wireless",IPX0,40.0,5.3,40,1,0,0,29990
+Sony,Over Ear,"Bluetooth, Wireless",IPX0,40.0,5.3,40,1,0,0,27030
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,398
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,497
+Kratos,In Ear,"Bluetooth, Wireless",IPX4,13.0,5.3,45,0,0,1,496
+Kratos,In Ear,"Bluetooth, Wireless",IPX4,13.0,5.3,45,0,0,1,498
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,399
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,0,1,499
+realme,In Ear,"Bluetooth, Wireless",IP55,13.4,5.4,45,0,1,0,1099
+realme,In Ear,"Bluetooth, Wireless",IP55,13.4,5.4,45,0,1,0,1099
+realme,In Ear,"Bluetooth, Wireless",IP55,13.4,5.4,45,0,1,0,1199
+OOGE,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,299
+Noise,Over Ear,Wireless,IPX4,40.0,6.0,40,1,0,0,2999
+Noise,Over Ear,Wireless,IPX4,40.0,5.3,40,1,0,0,4999
+Noise,Over Ear,Wireless,IPX4,40.0,5.3,80,1,0,0,6499
+Noise,Over Ear,Wireless,IPX4,40.0,5.3,40,1,0,0,4499
+Noise,Over Ear,Wireless,IPX4,40.0,6.0,40,1,0,0,2999
+Noise,Over Ear,Wireless,IPX4,40.0,5.3,80,1,0,0,6499
+Portronics,In Ear,Wireless,IPX0,14.2,5.4,45,0,1,0,729
+Portronics,In Ear,Wireless,IPX0,14.2,5.4,45,0,1,0,639
+Portronics,In Ear,Wireless,IPX4,14.2,5.4,45,0,1,0,648
+Portronics,In Ear,Wireless,IPX0,14.2,5.4,45,0,1,0,639
+Portronics,In Ear,Wireless,IPX0,14.2,5.4,45,0,1,0,822
+ZEBRONICS,On Ear,Wireless,IPX0,40.0,6.0,45,0,1,0,999
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,40,0,1,0,2299
+GOBOULT,Over Ear,"Bluetooth, Wired, Wireless",IPX4,40.0,5.4,40,1,0,0,2999
+GOBOULT,Over Ear,Wireless,IPX4,40.0,5.4,40,1,0,1,2799
+INVICTO,Over Ear,Wireless,IPX4,40.0,5.3,40,0,1,0,454
+ZEBRONICS,Over Ear,"Bluetooth 5.3, Wireless",IPX7,40.0,5.3,40,0,1,0,999
+GOBOULT,Over Ear,"Bluetooth, Wired, Wireless",IPX4,40.0,5.4,40,0,1,0,1999
+GOBOULT,Over Ear,"Bluetooth, Wired, Wireless",IPX4,40.0,5.4,40,0,1,0,349
+Marshall,On Ear,Bluetooth,IPX4,40.0,5.3,45,0,1,0,9999
+boAt,Over Ear,Bluetooth,IPX4,50.0,5.3,40,0,0,1,1999
+boAt,Over Ear,Wireless,IPX4,50.0,5.3,40,0,0,1,1699
+boAt,Over Ear,Wireless,IPX4,50.0,5.3,40,0,0,1,1499
+boAt,Over Ear,Bluetooth,IPX4,50.0,5.3,40,0,0,0,1999
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.4,40,1,0,0,3299
+boAt,Over Ear,Bluetooth,IPX4,40.0,5.4,40,1,0,0,3299
+ZEBRONICS,Over Ear,"Bluetooth 5.3, Wireless",IPX0,40.0,6.0,40,0,1,0,799
+ZEBRONICS,Over Ear,"Bluetooth 5.3, Wireless",IPX7,40.0,5.3,40,1,0,0,999
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,596
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,598
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,598
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,598
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,598
+pTron,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,598
+ADDOVA,Over Ear,Wireless,IPX4,40.0,5.3,40,0,1,0,499
+boAt,In Ear,Bluetooth,IPX5,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Wireless,IPX5,12.0,5.3,45,0,1,0,899
+boAt,In Ear,Bluetooth 5.3,IPX4,13.0,5.3,45,0,0,1,999
+boAt,In Ear,Bluetooth,IPX5,13.0,5.3,45,1,0,0,999
+boAt,In Ear,Bluetooth 5.3,IPX4,13.0,5.3,45,1,0,0,899
+boAt,In Ear,Bluetooth 5.3,IPX4,13.0,5.3,45,1,0,0,999
+amazon basics,On Ear,Wireless,IPX4,30.0,5.3,45,1,0,0,1499
+JBL,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,9999
+JBL,Over Ear,Wireless,IPX0,40.0,5.3,40,1,0,0,9999
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX4,40.0,5.4,40,0,1,0,1759
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,40,0,1,0,2299
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,40,0,1,0,2299
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX4,40.0,5.4,40,0,1,0,1799
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX4,40.0,5.4,40,0,1,0,1799
+HP,Over Ear,Wireless,IPX4,40.0,5.3,40,0,1,0,2004
+pTron,In Ear,Wireless,IPX4,14.0,5.3,45,0,1,0,455
+pTron,In Ear,Wireless,IPX4,14.0,5.3,45,0,1,0,499
+pTron,In Ear,Wireless,IPX4,14.0,5.3,45,0,1,0,499
+pTron,In Ear,Wireless,IPX4,14.0,5.3,45,0,1,0,499
+Noise,In Ear,Wireless,IPX4,10.0,5.3,50,0,1,0,999
+Noise,In Ear,bluetooth,IPX5,13.0,5.3,45,0,1,0,1223
+Noise,In Ear,Wireless,IPX4,10.0,5.3,50,1,0,0,999
+Noise,In Ear,Wireless,IPX4,10.0,5.3,50,0,1,0,999
+Noise,In Ear,Wireless,IPX4,10.0,5.3,50,0,1,0,999
+GOBOULT,Over Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,40,0,1,0,1699
+Noise,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1199
+Noise,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1199
+Noise,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1199
+Noise,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1199
+truke,In Ear,Wireless,IPX4,13.0,5.4,40,0,1,0,899
+truke,In Ear,Wireless,IPX4,13.0,5.4,40,0,1,0,899
+truke,In Ear,Wireless,IPX4,13.0,5.4,40,0,1,0,899
+truke,On Ear,Wireless,IPX4,16.0,5.4,45,0,0,1,1799
+truke,Open Ear,Wireless,IPX4,16.0,5.4,45,0,1,0,1799
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,45,0,1,0,999
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,45,0,1,0,1099
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,45,0,1,0,1099
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,45,0,1,0,1099
+OnePlus,In Ear,Wireless,IPX4,13.0,5.3,45,1,0,0,2499
+OnePlus,In Ear,Wireless,IPX4,13.0,5.3,45,1,0,0,2499
+OnePlus,In Ear,Wireless,IPX4,13.0,5.3,45,1,0,0,2499
+OnePlus,True Wireless,Wireless,IPX4,12.4,5.3,45,1,0,0,3099
+OnePlus,True Wireless,Wireless,IPX4,12.4,5.3,45,1,0,0,3099
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,40,1,0,0,1199
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,40,0,1,0,1199
+Noise,True Wireless,Wireless,IPX4,12.4,5.3,40,0,1,0,1199
+Noise,In Ear,Wireless,IPX4,13.0,5.3,40,0,1,0,1199
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,699
+Noise,True Wireless,Wireless,IPX4,11.0,5.3,45,0,1,0,1199
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1599
+boAt,In Ear,Bluetooth,IPX0,13.0,5.3,45,1,0,0,1999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,93
+boAt,In Ear,Bluetooth,IPX7,13.0,5.3,45,1,0,0,1799
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1699
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,180
+Philips,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,999
+Philips,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,999
+Philips,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,999
+Philips,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,1289
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,827
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX0,13.0,5.3,45,0,0,1,209
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,1239
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,899
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,899
+boAt,In Ear,Bluetooth,IPX5,13.0,5.3,45,1,0,0,1499
+boAt,In Ear,Bluetooth,IPX5,13.0,5.3,45,1,0,0,1499
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,899
+Generic,In Ear,Wireless,IPX4,13.0,5.1,45,1,0,0,249
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,40,1,0,0,1499
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,40,1,0,0,1499
+boAt,In Ear,Wireless,IPX5,13.0,5.0,45,0,1,0,999
+HAMMER,Over Ear,Wireless,IPX4,40.0,5.3,40,0,0,1,1999
+Sony,True Wireless,Wireless,IPX4,12.4,5.3,45,0,0,1,4290
+Sony,True Wireless,Wireless,IPX4,12.4,5.3,45,0,0,1,4370
+Sony,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,4699
+Sony,True Wireless,Wireless,IPX4,12.4,5.3,45,0,0,1,4299
+Sony,True Wireless,Wireless,IPX4,12.4,5.3,45,0,0,1,3769
+Mivi,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,999
+Mivi,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,999
+Mivi,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,999
+Mivi,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,899
+GOBOULT,On Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,60,0,1,0,1399
+GOBOULT,On Ear,"Bluetooth, Wireless",IPX5,40.0,5.4,60,0,1,0,1399
+GOBOULT,In Ear,Wireless,IPX4,10.0,5.4,45,0,1,0,999
+Generic,In Ear,Wireless,IPX4,13.0,5.1,45,1,0,0,259
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,849
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,899
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,899
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,899
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,849
+Fire-Boltt,True Wireless,Wireless,IPX4,12.4,5.4,50,0,1,0,899
+pTron,In Ear,Wireless,IPX5,13.0,5.3,45,0,1,0,596
+pTron,In Ear,Wireless,IPX5,13.0,5.3,45,0,1,0,597
+pTron,In Ear,Wireless,IPX5,13.0,5.3,40,0,1,0,696
+pTron,In Ear,Wireless,IPX5,13.0,5.3,50,0,1,0,696
+pTron,In Ear,Wireless,IPX5,13.0,5.3,50,0,1,0,698
+Generic,True Wireless,"Bluetooth 5.3, Wireless",IPX4,12.4,5.3,45,0,1,0,349
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,899
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,999
+boAt,In Ear,Bluetooth,IPX7,13.0,5.3,45,0,1,0,884
+realme,True Wireless,Wireless,IP55,12.4,5.4,45,1,0,0,1399
+realme,True Wireless,Wireless,IPX4,12.4,5.4,45,0,1,0,1199
+realme,True Wireless,Wireless,IPX4,12.4,5.4,45,1,0,0,1430
+realme,True Wireless,Wireless,IP55,12.4,5.4,45,1,0,0,1399
+realme,True Wireless,Wireless,IPX4,12.4,5.4,45,0,1,0,1799
+realme,True Wireless,Wireless,IPX4,12.4,5.4,45,0,1,0,1199
+GOBOULT,In Ear,Bluetooth,IPX4,10.0,5.4,45,1,1,1,1799
+GOBOULT,In Ear,Bluetooth,IPX4,10.0,5.4,45,1,1,1,1499
+GOBOULT,In Ear,Bluetooth,IPX4,10.0,5.4,45,1,1,1,1799
+truke,True Wireless,Wireless,IPX4,12.4,5.4,40,0,1,0,999
+truke,True Wireless,Wireless,IPX4,12.4,5.4,40,0,1,0,999
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,598
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,599
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,598
+pTron,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,598
+truke,In Ear,Wireless,IPX4,13.0,5.4,40,0,1,0,699
+truke,In Ear,Wireless,IPX4,13.0,5.4,40,0,1,0,699
+Kratos,In Ear,Wireless,IPX4,13.0,5.3,45,0,1,0,499
+Generic,In Ear,Wireless,IPX4,13.0,5.1,45,1,0,0,279
+GOBOULT,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1299
+GOBOULT,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1299
+GOBOULT,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1299
+GOBOULT,In Ear,Wireless,IPX4,13.0,5.4,45,0,1,0,1299
+GOBOULT,In Ear,Wireless,IPX5,13.0,5.4,45,0,1,0,1299
+GOBOULT,In Ear,"Bluetooth 5.4, Wireless",IPX4,13.0,5.4,45,0,1,0,1799
+GOBOULT,In Ear,Bluetooth,IPX7,13.0,5.4,45,0,1,0,1799
+GOBOULT,In Ear,"Bluetooth 5.4, Wireless",IPX4,13.0,5.4,45,0,1,0,1799
+GOBOULT,In Ear,"Bluetooth 5.4, Wireless",IPX4,13.0,5.4,45,0,1,0,1799
+soundcore,In Ear,Wireless,IPX4,10.0,5.3,45,0,1,0,1099
+soundcore,In Ear,Wireless,IPX4,10.0,5.3,45,0,1,0,1099
+soundcore,In Ear,Wireless,IPX4,10.0,5.3,45,0,1,0,949
+soundcore,In Ear,Wireless,IPX5,10.0,5.3,45,0,1,0,5377
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,0,1,0,999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,999
+truke,True Wireless,Wireless,IPX4,16.0,5.4,45,0,1,0,1599
+truke,True Wireless,Wireless,IPX4,16.0,5.4,45,0,1,0,1599
+ZON,Over Ear,"Bluetooth 5.4, Wired, Wireless",IPX4,50.0,5.4,40,0,1,0,7499
+Generic,In Ear,Wireless,IPX4,12.0,5.1,45,1,0,0,269
+Perytong,On Ear,Wireless,IPX4,40.0,5.4,45,0,1,0,899
+Perytong,On Ear,Wireless,IPX4,40.0,5.4,45,0,1,0,899
+pTron,In Ear,Wireless,IPX5,13.0,5.3,40,0,1,0,698
+realme,True Wireless,"Bluetooth, Wireless",IPX4,12.4,5.4,45,1,0,0,1899
+realme,True Wireless,"Bluetooth, Wireless",IPX4,12.4,5.4,45,1,0,0,2299
+realme,True Wireless,"Bluetooth, Wireless",IPX4,12.4,5.4,45,1,0,0,1899
+realme,True Wireless,"Bluetooth, Wireless",IPX4,12.4,5.4,45,1,0,0,1899
+Generic,In Ear,Wireless,IPX4,13.0,5.1,45,1,0,0,269
+GOBOULT,In Ear,Bluetooth,IPX4,13.0,5.4,45,1,0,0,1499
+GOBOULT,In Ear,Bluetooth,IPX4,13.0,5.4,45,1,0,0,1499
+GOBOULT,In Ear,Bluetooth,IPX4,13.0,5.4,45,1,0,0,1499
+boAt,In Ear,Bluetooth,IPX4,13.0,6.1,45,1,0,0,1599
+URBN,On Ear,Wireless,IPX4,40.0,5.4,45,0,1,0,1299
+URBN,On Ear,Wireless,IPX4,40.0,5.4,45,0,1,0,1299
+Noise,True Wireless,Wireless,IPX4,10.0,5.3,45,0,1,0,1399
+Noise,True Wireless,Wireless,IPX4,10.0,5.3,45,0,1,0,1399
+Noise,True Wireless,Wireless,IPX4,10.0,5.3,45,0,1,0,1399
+Noise,True Wireless,Wireless,IPX4,10.0,5.3,45,0,1,0,1399
+Noise,True Wireless,Wireless,IPX4,10.0,5.3,45,0,1,0,1399
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,1999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,1999
+boAt,In Ear,Bluetooth,IPX4,13.0,5.3,45,1,0,0,1899
+JBL,True Wireless,Wireless,IP54,12.4,5.3,45,1,0,0,2513
+JBL,True Wireless,Wireless,IP54,12.4,5.3,45,1,0,0,2513

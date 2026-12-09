@@ -1,0 +1,5 @@
+Model,Best CV MAE,Best Parameters
+Extra Trees,479.0904473417245,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2, 'model__n_estimators': 200}"
+Decision Tree,482.32455761437143,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2}"
+Gradient Boosting,496.08666427642083,"{'model__learning_rate': 0.1, 'model__max_depth': 3, 'model__n_estimators': 200}"
+Random Forest,501.10538209490335,"{'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__min_samples_split': 2, 'model__n_estimators': 400}"
